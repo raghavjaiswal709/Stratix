@@ -8,8 +8,8 @@ export const dynamic = "force-dynamic";
 /**
  * GET /api/prompts/[key]
  * Read-only, any signed-in user — used by client-side "copy prompt to
- * clipboard" panels (Journal Analytics, AI Report, Content Creator Daily
- * Analysis) so admin edits to those prompts take effect without a redeploy.
+ * clipboard" panels (Journal Analytics, AI Report) so admin edits to those
+ * prompts take effect without a redeploy.
  */
 export async function GET(_req: NextRequest, { params }: { params: Promise<{ key: string }> }) {
   const session = await auth();

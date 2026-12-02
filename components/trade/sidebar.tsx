@@ -31,7 +31,6 @@ import {
   Newspaper,
   Settings,
   Database,
-  Layers2,
   CalendarClock,
 } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -70,7 +69,6 @@ const lifeItems = [
   { href: "/habits",           label: "Habits",         icon: Activity },
   { href: "/diary",            label: "Diary",          icon: PenLine },
   { href: "/notes",            label: "Notes",          icon: StickyNote },
-  { href: "/content-creator",  label: "Content Creator", icon: Layers2 },
 ];
 
 function getActiveSidebarItems(preferences: any): {
@@ -105,7 +103,6 @@ function getActiveSidebarItems(preferences: any): {
     if (item.href === "/habits") return items.habits !== false;
     if (item.href === "/diary") return items.diary !== false;
     if (item.href === "/notes") return items.notes !== false;
-    if (item.href === "/content-creator") return items.contentCreator !== false;
     return true;
   });
 

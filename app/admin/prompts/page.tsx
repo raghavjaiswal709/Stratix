@@ -30,7 +30,7 @@ interface PromptEntry {
   updatedBy?: string;
 }
 
-const CATEGORY_ORDER = ["Journal", "News Analysis", "Ask AI", "AI Report (CHoCH QLM)", "Content Creator"];
+const CATEGORY_ORDER = ["Journal", "News Analysis", "Ask AI", "AI Report (CHoCH QLM)"];
 
 const KIND_LABEL: Record<PromptEntry["kind"], string> = {
   system: "SYSTEM",

@@ -30,7 +30,6 @@ import {
   Radio,
   BrainCircuit,
   Database,
-  Layers2,
   CalendarClock,
 } from "lucide-react";
 
@@ -57,7 +56,6 @@ const sidebarOptionMeta = [
   { key: "habits",       label: "Habits",        icon: Activity,        category: "Life-OS" },
   { key: "diary",        label: "Diary",         icon: PenLine,         category: "Life-OS" },
   { key: "notes",        label: "Notes",         icon: StickyNote,      category: "Life-OS" },
-  { key: "contentCreator",label: "Content Creator",icon: Layers2,       category: "Life-OS" },
 ];
 
 export default function SettingsPage() {
@@ -123,7 +121,6 @@ export default function SettingsPage() {
       habits: true,
       diary: true,
       notes: true,
-      contentCreator: true,
     };
 
     const updated = {
@@ -277,7 +274,6 @@ export default function SettingsPage() {
       habits: true,
       diary: true,
       notes: true,
-      contentCreator: true,
     };
 
     const updatedPrefs = {
@@ -327,7 +323,6 @@ export default function SettingsPage() {
     habits: true,
     diary: true,
     notes: true,
-    contentCreator: true,
   };
 
   return (
@@ -744,7 +739,6 @@ export default function SettingsPage() {
                   habits: true,
                   diary: true,
                   notes: true,
-                  contentCreator: true,
                 };
 
                 return (
